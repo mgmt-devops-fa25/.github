@@ -1,0 +1,2 @@
+# DevOps at DSB
+This organization supports the **DevOps and Technology Solutions** course – a core course offering in the [Master of Business and Technology](https://business.purdue.edu/master-of-business/master-of-business-and-technology/) (MBT) from the Purdue University Daniels School of Business.
